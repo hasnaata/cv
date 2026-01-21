@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hasnaa Alsayyed - Erken Çocukluk Öğretmeni</title>
+    <link rel="alternate" hreflang="en" href="https://hasnaata.github.io/cv/?lang=en" />
+    <link rel="alternate" hreflang="tr" href="https://hasnaata.github.io/cv/?lang=tr" />
+    <link rel="alternate" hreflang="x-default" href="https://hasnaata.github.io/cv/" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Baloo Bhaijaan 2', cursive;
+            background: linear-gradient(135deg, #9bccdd 0%, white 100%);
+            color: black;
+            line-height: 1.6;
+        }
+
+        .language-switch {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 1000;
+        }
+
+        .language-switch a {
+            background-color: #2372e2;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .language-switch a:hover {
+            background-color: #630c91;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Header */
+        header {
+            text-align: center;
+            padding: 60px 20px 40px;
+            background: linear-gradient(135deg, #630c91 0%, #2372e2 100%);
+            color: white;
+            border-radius: 0 0 50px 50px;
+            margin-bottom: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        header h1 {
+            font-size: 3.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        header p {
+            font-size: 1.5em;
+            margin-bottom: 5px;
+        }
+
+        .subtitle {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        /* Section Styling */
+        section {
+            background: white;
+            margin: 30px auto;
+            padding: 40px;
+            border-radius: 30px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            max-width: 1000px;
+        }
+
+        section h2 {
+            font-size: 2.5em;
+            color: #630c91;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        section h2:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(90deg, #2372e2, #9bccdd);
+            border-radius: 2px;
+        }
+
+        /* About Section */
+        .about-content {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .profile-img {
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 8px solid #9bccdd;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+
+        .about-text {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .about-text p {
+            font-size: 1.2em;
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        /* Experience & Education */
+        .timeline-item {
+            margin-bottom: 30px;
+            padding-left: 30px;
+            border-left: 4px solid #9bccdd;
+            position: relative;
+        }
+
+        .timeline-item:before {
+            content: '★';
+            position: absolute;
+            left: -15px;
+            top: 0;
+            background: #2372e2;
+            color: white;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+        }
+
+        .timeline-item h3 {
+            color: #2372e2;
+            font-size: 1.8em;
+            margin-bottom: 5px;
+        }
+
+        .timeline-item .date {
+            color: #630c91;
+            font-weight: 600;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+
+        .timeline-item p {
+            color: #555;
+            font-size: 1.1em;
+        }
+
+        /* Skills */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .skill-card {
+            background: linear-gradient(135deg, #9bccdd, #2372e2);
+            color: white;
+            padding: 25px;
+            border-radius: 20px;
+            text-align: center;
+            font-size: 1.2em;
+            font-weight: 600;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-5px) scale(1.05);
+        }
+
+        /* Projects */
+        .project-item {
+            background: #f8f9fa;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 15px;
+            border-left: 5px solid #630c91;
+        }
+
+        .project-item h3 {
+            color: #630c91;
+            font-size: 1.6em;
+            margin-bottom: 10px;
+        }
+
+        .project-item p {
+            color: #555;
+            font-size: 1.1em;
+        }
+
+        /* Certifications */
+        .cert-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 20px;
+        }
+
+        .cert-card {
+            background: linear-gradient(135deg, #630c91, #2372e2);
+            color: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+        }
+
+        .cert-card h3 {
+            font-size: 1.5em;
+            margin-bottom: 10px;
+        }
+
+        .cert-card p {
+            font-size: 1.1em;
+            opacity: 0.95;
+        }
+
+        /* Gallery */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .gallery-item {
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.05);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Contact */
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            font-size: 1.3em;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 15px;
+            transition: all 0.3s ease;
+        }
+
+        .contact-item:hover {
+            background: #9bccdd;
+            color: white;
+            transform: translateX(10px);
+        }
+
+        .contact-icon {
+            font-size: 1.5em;
+            color: #2372e2;
+            min-width: 40px;
+            text-align: center;
+        }
+
+        .contact-item:hover .contact-icon {
+            color: white;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #630c91;
+            color: white;
+            margin-top: 50px;
+            border-radius: 50px 50px 0 0;
+        }
+
+        footer p {
+            font-size: 1.2em;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2.5em;
+            }
+
+            header p {
+                font-size: 1.2em;
+            }
+
+            section {
+                padding: 25px;
+            }
+
+            section h2 {
+                font-size: 2em;
+            }
+
+            .about-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .profile-img {
+                width: 200px;
+                height: 200px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="language-switch">
+        <a href="en.html">🇬🇧 English</a>
+    </div>
+
+    <header>
+        <h1>Hasnaa Alsayyed Mohammed Ata</h1>
+        <p>Montessori Sertifikalı Erken Çocukluk Öğretmeni</p>
+        <p class="subtitle">Yaratıcı Öğrenme ile Genç Zihinlere İlham Verme ✨</p>
+    </header>
+
+    <div class="container">
+        <!-- About Section -->
+        <section id="about">
+            <h2>👋 Hakkımda</h2>
+            <div class="about-content">
+                <img src="DSC_0120 copy.jpg" alt="Hasnaa Alsayyed" class="profile-img">
+                <div class="about-text">
+                    <p>Merhaba! Ben Hasnaa, Montessori sertifikası ve Eğitim Fakültesi Erken Çocukluk bölümünden (İngilizce) mezuniyete sahip tutkulu bir erken çocukluk eğitimcisiyim.</p>
+                    <p>Öğrenmeyi eğlenceli ve ilgi çekici hale getirmek için uygulamalı aktiviteler, el sanatları, şarkılar, oyunlar ve yaratıcı yöntemler kullanmaya inanıyorum. Her çocuğun benzersiz olduğunu anlıyorum ve çocukların potansiyellerini keşfetmelerine yardımcı olmak için Makaton, teknoloji entegrasyonu ve sanat gibi yenilikçi yaklaşımlar kullanıyorum.</p>
+                    <p>Mısır ve Türkiye'de öğretmenlik deneyimine sahip olarak, çocukların geliştiği kapsayıcı ve neşeli öğrenme ortamları yaratmaya kendimi adadım.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience">
+            <h2>💼 Profesyonel Deneyim</h2>
+
+            <div class="timeline-item">
+                <h3>İngilizce Öğretmeni</h3>
+                <div class="date">Temmuz 2017 - Eylül 2019</div>
+                <p><strong>Effective Learning Academy, Mısır</strong></p>
+                <p>3 yıl boyunca küçük çocuklara İngilizce, Matematik ve Fen Bilgisi öğrettim. Müfredata uygulamalı aktiviteler, el sanatları ve yaşa uygun ICDL (bilgisayar becerileri) entegre ettim. Eğitimi heyecan verici ve erişilebilir kılan ilgi çekici öğrenme deneyimleri yarattım.</p>
+            </div>
+
+            <div class="timeline-item">
+                <h3>Öğretmen Eğitimi</h3>
+                <div class="date">2015 - 2019</div>
+                <p><strong>Ismail Habrouk Okulu, Mısır</strong></p>
+                <p>Kapsamlı 3 yıllık öğretmen eğitim programını tamamladım, pratik sınıf yönetimi becerileri ve erken çocukluk eğitiminde pedagojik uzmanlık geliştirdim.</p>
+            </div>
+
+            <div class="timeline-item">
+                <h3>Usta Öğretici - Çocuk Gelişimi</h3>
+                <div class="date">2020 - 2021</div>
+                <p><strong>Özel Rumeli Koleji Milletlerarası Okulu, İstanbul, Türkiye</strong></p>
+                <p>Çocuk gelişimi konusunda uzmanlaşmış Usta Öğretici olarak görev yaptım. Türkiye Milli Eğitim Bakanlığı tarafından çalışma izni yetkilendirmesi ile resmi olarak tanındım. Erken çocukluk eğitimi uygulamalarında uzman rehberlik sağladım.</p>
+            </div>
+        </section>
+
+        <!-- Education & Certifications -->
+        <section id="education">
+            <h2>🎓 Eğitim ve Sertifikalar</h2>
+
+            <div class="timeline-item">
+                <h3>Eğitim Fakültesi - Erken Çocukluk Bölümü Lisans</h3>
+                <div class="date">Mezuniyet 2019</div>
+                <p><strong>Eğitim Fakültesi, İngilizce Bölümü</strong></p>
+                <p>İngilizce dil eğitimi ve çocuk gelişimi odaklı erken çocukluk eğitimi uzmanlaşması.</p>
+            </div>
+
+            <div class="cert-grid">
+                <div class="cert-card">
+                    <h3>🌟 TEFL/TESOL Sertifikası</h3>
+                    <p>140 saatlik Yabancı Dil Olarak İngilizce Öğretimi sertifikası</p>
+                    <p>Uluslararası TEFL Organizasyonu</p>
+                    <p><strong>Kasım 2021</strong></p>
+                </div>
+
+                <div class="cert-card">
+                    <h3>🎯 Montessori Sertifikası</h3>
+                    <p>Sertifikalı Montessori Erken Çocukluk Eğitimcisi</p>
+                    <p>Çocuk merkezli öğrenme yaklaşımlarında özel eğitim</p>
+                </div>
+
+                <div class="cert-card">
+                    <h3>💻 ICDL Sertifikası</h3>
+                    <p>Uluslararası Bilgisayar Kullanma Lisansı</p>
+                    <p>Eğitimde teknoloji entegrasyonu</p>
+                </div>
+
+                <div class="cert-card">
+                    <h3>📜 İş Deneyim Belgesi</h3>
+                    <p>Özel Rumeli Koleji Milletlerarası Okulu</p>
+                    <p>Usta Öğretici - Çocuk Gelişimi</p>
+                    <p><strong>Kasım 2020</strong></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills">
+            <h2>🌈 Beceriler ve Uzmanlıklar</h2>
+            <div class="skills-grid">
+                <div class="skill-card">İngilizce Dil Eğitimi</div>
+                <div class="skill-card">Montessori Metodu</div>
+                <div class="skill-card">Makaton İşaret Dili</div>
+                <div class="skill-card">Sanat ve El İşleri</div>
+                <div class="skill-card">ICDL / Teknoloji</div>
+                <div class="skill-card">Çocuk Psikolojisi</div>
+                <div class="skill-card">Müfredat Geliştirme</div>
+                <div class="skill-card">Yaratıcı Çizim</div>
+                <div class="skill-card">Müzik (Keman)</div>
+                <div class="skill-card">Sınıf Yönetimi</div>
+                <div class="skill-card">Fonetik ve Okuryazarlık</div>
+                <div class="skill-card">STEM Eğitimi</div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <h2>🎨 Projeler ve Öğretim Yöntemleri</h2>
+
+            <div class="project-item">
+                <h3>📚 İngilizce - Makaton ve Fonetik Entegrasyonu</h3>
+                <p>Makaton işaret dili ve uygulamalı el sanatları kullanarak yenilikçi fonetik öğretim yöntemleri geliştirdim. Bu çok duyulu yaklaşım, farklı öğrenme stillerine sahip çocukların görsel, dokunsal ve kinestetik aktiviteler aracılığıyla İngilizce okuryazarlık becerilerinde ustalaşmasına yardımcı olur.</p>
+            </div>
+
+            <div class="project-item">
+                <h3>🔬 Matematik ve Fen - Yaratıcı Öğretim Araçları</h3>
+                <p>Teknoloji entegrasyonu, Makaton ve uygulamalı el sanatları kullanarak matematiksel ve bilimsel kavramları öğretmek için ilgi çekici yöntemler yarattım. Çocuklar sayıları, kalıpları ve bilimsel ilkeleri interaktif deneyler ve yaratıcı projeler aracılığıyla keşfederler.</p>
+            </div>
+
+            <div class="project-item">
+                <h3>📖 Kapsamlı Anaokulu Müfredatı</h3>
+                <p>Yaşa uygun, kapsamlı müfredat tasarladım:</p>
+                <p>• İngilizce Dil Sanatları • Matematik • Fen Bilgisi • Teknoloji Entegrasyonu<br>
+                • Sağlık ve Zindelik • Yaratıcı Sanatlar • Müzik Eğitimi</p>
+                <p>Her bileşen, çocukların gelişim aşamalarına ve bireysel öğrenme ihtiyaçlarına göre uyarlanmıştır.</p>
+            </div>
+
+            <div class="project-item">
+                <h3>💻 Erken Öğrenmede Teknoloji</h3>
+                <p>Çocuklara teknoloji kavramlarını güvenli, yaşa uygun yollarla tanıtan dersler geliştirdim. Tartışmalar, teknolojinin ne olduğunu, faydalarını, sorumlu kullanımını ve dijital vatandaşlığı içerir - çocukları modern dünyaya hazırlar.</p>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery">
+            <h2>📸 Sınıf Anları</h2>
+            <div class="gallery">
+                <div class="gallery-item">
+                    <img src="Clipboard 2026-01-21 at 11.03.15.png" alt="Sınıfta çalışmalarını gösteren mutlu öğrenciler">
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>📞 İletişim</h2>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <span class="contact-icon">📧</span>
+                    <span>ahasnaa84@gmail.com</span>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">📱</span>
+                    <span>+90 531 569 96 84</span>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">📍</span>
+                    <span>Engiz, Samsun, Türkiye</span>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>© 2026 Hasnaa Alsayyed Mohammed Ata - Erken Çocukluk Eğitimcisi</p>
+        <p>Her Çocuk İçin Neşeli Öğrenme Deneyimleri Yaratmak 🌟</p>
+    </footer>
+</body>
+</html>
